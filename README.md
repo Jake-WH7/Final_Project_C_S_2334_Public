@@ -1,19 +1,14 @@
-## Getting Started
+# ArrayList vs. LinkedList Performance in Java
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+For our CS 2334 final project, we built our own array list and linked list and compared them with Java's `ArrayList` and `LinkedList`. We timed lookups, traversal, insertions, and removals using integers and strings.
 
-## Folder Structure
+## Run the benchmarks
 
-The workspace contains two folders by default, where:
+With a JDK installed, run these commands from the project folder.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
-# Final_Project_C_S_2334_Public
+```sh
+mkdir -p out
+javac -d out src/*.java
+java -cp out BenchmarkRunner
+java -cp out StringBenchmarkRunner
+```
